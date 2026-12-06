@@ -4,11 +4,11 @@
 
 **Agricultural computer vision · Industry–academic capstone, 2024**
 
-Batch inference for leaf and diseased-leaf detection. The script loads a local YOLO checkpoint, counts detections, and writes annotated images with a rule-based health indicator.
+Detect leaves with a local YOLO checkpoint. Count healthy and diseased leaves, then save annotated images with a rule-based health indicator.
 
 [Project case study](https://andimsewon.github.io/guardians-of-farm-project.html) · [한국어 자료](./README_KOR) · [Inference code](./detector.py)
 
-## At a glance
+## Implementation
 
 | Component | Included implementation |
 | :--- | :--- |
